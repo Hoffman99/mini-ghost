@@ -4,7 +4,7 @@ Script en Python que emula la funcionalidad básica de Gobuster/Dirbuster para d
 
 ## Diagrama del Algoritmo
 
-![Diagrama Mini-Ghost](https://raw.githubusercontent.com/Hoffman99/reconocimiento_red/main/mini-ghost.png)
+![Diagrama Mini-Ghost](https://github.com/Hoffman99/mini-ghost/blob/main/mini-ghost.png)
 
 ## Características
 
